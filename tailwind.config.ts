@@ -16,8 +16,11 @@ export default {
       fontFamily: {
         sans: ['Outfit', 'system-ui', 'sans-serif'],
         inter: ['Inter', 'system-ui', 'sans-serif'],
+        serif: ['Fraunces', 'Georgia', 'serif'],
       },
       colors: {
+        glow: { DEFAULT: "hsl(var(--glow))", soft: "hsl(var(--glow-soft))" },
+        mint: "hsl(var(--mint))",
         border: "hsl(var(--border))",
         input: "hsl(var(--input))",
         ring: "hsl(var(--ring))",
@@ -87,6 +90,9 @@ export default {
         "2xl": "calc(var(--radius) + 8px)",
       },
       keyframes: {
+        "mw-float": { "0%,100%": { transform: "translateY(0)" }, "50%": { transform: "translateY(-8px)" } },
+        "mw-fade": { from: { opacity: "0", transform: "translateY(8px)" }, to: { opacity: "1", transform: "none" } },
+        "mw-blink": { "0%,100%": { opacity: "1" }, "50%": { opacity: "0" } },
         "accordion-down": {
           from: { height: "0" },
           to: { height: "var(--radix-accordion-content-height)" },
@@ -105,6 +111,9 @@ export default {
         },
       },
       animation: {
+        "mw-float": "mw-float 6s ease-in-out infinite",
+        "fade-in": "mw-fade 0.4s ease-out",
+        "mw-blink": "mw-blink 1s step-end infinite",
         "accordion-down": "accordion-down 0.2s ease-out",
         "accordion-up": "accordion-up 0.2s ease-out",
         "float": "float 6s ease-in-out infinite",

@@ -1,5 +1,31 @@
 @tailwind base;
 @tailwind components;
+
+@layer base {
+  .mulu {
+    --background: 228 30% 6%;
+    --foreground: 40 30% 95%;
+    --card: 228 26% 10%;
+    --card-foreground: 40 30% 95%;
+    --popover: 228 26% 10%;
+    --popover-foreground: 40 30% 95%;
+    --primary: 262 90% 68%;
+    --primary-foreground: 228 30% 6%;
+    --secondary: 228 22% 15%;
+    --secondary-foreground: 40 30% 95%;
+    --muted: 228 20% 14%;
+    --muted-foreground: 228 12% 66%;
+    --accent: 262 90% 68%;
+    --accent-foreground: 228 30% 6%;
+    --border: 228 20% 18%;
+    --input: 228 20% 20%;
+    --ring: 262 90% 68%;
+    --glow: 262 90% 68%;
+    --glow-soft: 262 60% 30%;
+    --mint: 158 64% 60%;
+  }
+}
+
 @tailwind utilities;
 
 @layer base {

@@ -17,6 +17,7 @@ import AdminMessages from "./pages/AdminMessages";
 import ResetPassword from "./pages/ResetPassword";
 import RequireAdmin from "./components/auth/RequireAdmin";
 import NotFound from "./pages/NotFound";
+import Anmelden from "./pages/Anmelden";
 import ScrollToTop from "./components/ScrollToTop";
 import SkipLink from "./components/SkipLink";
 import DemoAdminBlog from "./pages/demo/DemoAdminBlog";
@@ -81,6 +82,7 @@ const App = () => (
             <Route path="/demo/admin/posts" element={<DemoAdminBlog />} />
             <Route path="/demo/admin/categories" element={<DemoAdminCategories />} />
             <Route path="/demo/admin/users" element={<DemoAdminUsers />} />
+            <Route path="/anmelden" element={<Anmelden />} />
             {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
             <Route path="*" element={<NotFound />} />
           </Routes>
