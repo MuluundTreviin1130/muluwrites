@@ -3,26 +3,28 @@
 
 @layer base {
   .mulu {
-    --background: 228 30% 6%;
-    --foreground: 40 30% 95%;
-    --card: 228 26% 10%;
-    --card-foreground: 40 30% 95%;
-    --popover: 228 26% 10%;
-    --popover-foreground: 40 30% 95%;
-    --primary: 262 90% 68%;
-    --primary-foreground: 228 30% 6%;
-    --secondary: 228 22% 15%;
-    --secondary-foreground: 40 30% 95%;
-    --muted: 228 20% 14%;
-    --muted-foreground: 228 12% 66%;
-    --accent: 262 90% 68%;
-    --accent-foreground: 228 30% 6%;
-    --border: 228 20% 18%;
-    --input: 228 20% 20%;
-    --ring: 262 90% 68%;
-    --glow: 262 90% 68%;
-    --glow-soft: 262 60% 30%;
-    --mint: 158 64% 60%;
+    --background: 0 0% 100%;
+    --foreground: 183 19% 15%;
+    --card: 0 0% 100%;
+    --card-foreground: 183 19% 15%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 183 19% 15%;
+    --primary: 172 65% 24%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 150 11% 97%;
+    --secondary-foreground: 183 19% 15%;
+    --muted: 150 11% 97%;
+    --muted-foreground: 183 8% 40%;
+    --accent: 172 30% 92%;
+    --accent-foreground: 172 65% 20%;
+    --border: 160 11% 85%;
+    --input: 160 11% 85%;
+    --ring: 172 65% 24%;
+    --glow: 183 19% 15%;
+    --glow-soft: 160 11% 85%;
+    --mint: 172 65% 24%;
+    --paper: 150 11% 97%;
+    --shadow-paper: 0 24px 60px -28px hsl(183 19% 15% / 0.28);
   }
 }
 

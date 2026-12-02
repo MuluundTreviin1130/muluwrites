@@ -18,9 +18,11 @@ export default {
         inter: ['Inter', 'system-ui', 'sans-serif'],
         serif: ['Fraunces', 'Georgia', 'serif'],
       },
+      boxShadow: { paper: "var(--shadow-paper)" },
       colors: {
         glow: { DEFAULT: "hsl(var(--glow))", soft: "hsl(var(--glow-soft))" },
         mint: "hsl(var(--mint))",
+        paper: "hsl(var(--paper))",
         border: "hsl(var(--border))",
         input: "hsl(var(--input))",
         ring: "hsl(var(--ring))",
