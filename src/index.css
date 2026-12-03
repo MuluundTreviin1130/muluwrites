@@ -3,6 +3,28 @@
 
 @layer base {
   .mulu {
+    --background: 228 30% 6%;
+    --foreground: 40 30% 95%;
+    --card: 228 26% 10%;
+    --card-foreground: 40 30% 95%;
+    --popover: 228 26% 10%;
+    --popover-foreground: 40 30% 95%;
+    --primary: 262 90% 68%;
+    --primary-foreground: 228 30% 6%;
+    --secondary: 228 22% 15%;
+    --secondary-foreground: 40 30% 95%;
+    --muted: 228 20% 14%;
+    --muted-foreground: 228 12% 66%;
+    --accent: 262 90% 68%;
+    --accent-foreground: 228 30% 6%;
+    --border: 228 20% 18%;
+    --input: 228 20% 20%;
+    --ring: 262 90% 68%;
+    --glow: 262 90% 68%;
+    --glow-soft: 262 60% 30%;
+    --mint: 158 64% 60%;
+  }
+  .fourwriting {
     --background: 0 0% 100%;
     --foreground: 183 19% 15%;
     --card: 0 0% 100%;
@@ -25,6 +47,17 @@
     --mint: 172 65% 24%;
     --paper: 150 11% 97%;
     --shadow-paper: 0 24px 60px -28px hsl(183 19% 15% / 0.28);
+  }
+}
+
+@layer utilities {
+  .fourwriting, .fourwriting * { letter-spacing: 0; }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    .fourwriting *, .fourwriting *::before, .fourwriting *::after {
+      animation: none !important;
+      transition: none !important;
+    }
   }
 }
 

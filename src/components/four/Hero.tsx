@@ -25,7 +25,7 @@ const Hero = () => {
       <div className="mx-auto grid max-w-7xl items-center gap-16 px-6 lg:grid-cols-[1.05fr_1fr]">
         <div>
           <p className="text-sm tracking-wide text-primary">Für Journals, Konferenzen, Master- und Doktorarbeiten</p>
-          <h1 className="mt-5 font-serif text-5xl leading-[1.04] tracking-tight md:text-7xl">
+          <h1 className="mt-5 font-serif text-5xl leading-[1.04] md:text-7xl">
             Du denkst.<br /><em className="text-primary">Dein Paper</em> entsteht.
           </h1>
           <p className="mt-7 max-w-xl text-lg leading-relaxed text-muted-foreground">
@@ -42,12 +42,12 @@ const Hero = () => {
         </div>
 
         <div className={reduced ? "" : "animate-mw-float"}>
-          <div className="rounded-xl border border-border bg-card shadow-paper">
+          <div className="rounded-lg border border-border bg-card shadow-paper">
             <div className="flex items-center justify-between border-b border-border px-5 py-3 text-xs text-muted-foreground">
               <span>manuskript · Entwurf 3</span>
               <span>Berger et al.</span>
             </div>
-            <div className="grid min-h-[340px] gap-5 p-6 sm:grid-cols-[1fr_190px]">
+            <div className="grid grid-rows-[auto_140px] gap-5 p-5 sm:grid-cols-[1fr_150px] sm:grid-rows-1 sm:min-h-[430px] xl:grid-cols-[1fr_190px]">
               <article className="text-[14px] leading-relaxed">
                 <h3 className="font-serif text-lg leading-snug">{MS.title}</h3>
                 <p className="mt-1 text-xs text-muted-foreground">{MS.authors}</p>
@@ -74,10 +74,10 @@ const Hero = () => {
             </div>
             <div className="flex gap-1 border-t border-border p-2" role="tablist" aria-label="Szenen">
               {SCENES.map((s, k) => (
-                <button key={s.label} role="tab" aria-selected={i === k} onClick={() => { setI(k); setAuto(false); }}
-                  className={`flex flex-1 items-center justify-center gap-1.5 rounded-md py-1.5 text-xs transition-colors ${i === k ? "bg-accent text-accent-foreground" : "text-muted-foreground hover:bg-muted"}`}>
+                <Button variant="ghost" key={s.label} role="tab" aria-selected={i === k} onClick={() => { setI(k); setAuto(false); }}
+                  className={`h-9 min-w-0 flex-1 flex-col gap-0.5 rounded-md px-1 py-1 text-[10px] sm:flex-row sm:gap-1.5 sm:text-xs ${i === k ? "bg-accent text-accent-foreground" : "text-muted-foreground hover:bg-muted"}`}>
                   <s.icon className="h-3.5 w-3.5" />{s.label}
-                </button>
+                </Button>
               ))}
             </div>
           </div>
